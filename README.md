@@ -7,8 +7,7 @@ Type "a man boarding up a window" and get back the frames that match, each with 
   <img src="docs/media/demo.webp" alt="Typing a description on the search page, the matching shots arriving, opening one and then one of the shots that look like it" width="960">
 </p>
 
-Try it at [framesearch.carlos-garavito.workers.dev](https://framesearch.carlos-garavito.workers.dev).
-The public site holds a handful of films, and anyone can search them read-only.
+The public demo is offline; run it yourself by following [Self-hosting](#self-hosting).
 
 ## What it does
 
@@ -74,6 +73,6 @@ Features ship behind booleans in the `vars` of `apps/api/wrangler.jsonc`, read t
 ## Legal
 
 The frames belong to their rights holders and are shown at reduced resolution as a fair-use defence, with no licence granted.
-The [about page](https://framesearch.carlos-garavito.workers.dev/about) has the full note, and rights holders ask for removal through GitHub issues.
+The [about page](apps/web/src/about-page.tsx) has the full note, and rights holders ask for removal through GitHub issues.
 
 The code is MIT licensed.
